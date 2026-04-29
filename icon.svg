@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#07111f"/>
+  <path d="M76 355 181 175l73 125 45-78 137 133H76Z" fill="#2bd39b"/>
+  <path d="M181 175 254 300l45-78 137 133H284L181 175Z" fill="#65d4ff" opacity=".92"/>
+  <circle cx="353" cy="151" r="44" fill="#f7c948"/>
+  <path d="M116 386h280" stroke="#eef6ff" stroke-width="28" stroke-linecap="round"/>
+  <text x="256" y="455" text-anchor="middle" font-family="Arial, sans-serif" font-size="58" font-weight="800" fill="#eef6ff">GEO</text>
+</svg>

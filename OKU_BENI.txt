@@ -1,0 +1,19 @@
+Ileri Jeoteknik Lab v12 Mobile Web
+
+Bu paket telefon ve internet sayfasi kullanimi icin hazirlandi.
+
+Icerik:
+- index.html: Mobil uyumlu ana uygulama.
+- manifest.webmanifest: Telefonda ana ekrana ekleme/PWA bilgisi.
+- sw.js: Web sunucusunda offline onbellek destegi.
+- icon.svg: Uygulama simgesi.
+
+Kullanim:
+1. Bilgisayarda index.html dosyasini acarak dogrudan kullanabilirsin.
+2. Telefon veya internet sayfasi icin bu klasoru GitHub Pages, Netlify, okul sunucusu veya herhangi bir statik web host'a yukleyebilirsin.
+3. Web adresi HTTPS uzerinden acildiginda telefonda tarayici menusunden "Ana ekrana ekle" secenegiyle uygulama gibi kullanilabilir.
+
+Not:
+- Tek HTML surumu internet gerektirmez.
+- PWA/offline ozelligi file:// acilisinda degil, web sunucusunda calisir.
+- Toprak mekanigi v11 ve kayac mekanigi v10 modulleri korunmustur.

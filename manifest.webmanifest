@@ -1,0 +1,19 @@
+{
+  "name": "İleri Jeoteknik Lab",
+  "short_name": "Jeoteknik Lab",
+  "description": "Toprak ve kayaç mekaniği laboratuvar deneyleri için mobil uyumlu hesap, grafik ve rapor uygulaması.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
